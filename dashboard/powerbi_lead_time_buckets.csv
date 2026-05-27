@@ -1,0 +1,17 @@
+lead_time_bucket,hotel,total_bookings,total_canceled,avg_adr,cancel_rate
+0-30,City Hotel,20253,4926,109.98,24.32
+0-30,Resort Hotel,12108,1829,88.45,15.11
+31-60,City Hotel,11888,4607,106.5,38.75
+31-60,Resort Hotel,5081,1566,105.61,30.82
+61-90,City Hotel,8908,3692,107.82,41.45
+61-90,Resort Hotel,3675,1275,103.68,34.69
+91-120,City Hotel,7447,3486,109.18,46.81
+91-120,Resort Hotel,2987,1159,103.89,38.8
+121-180,City Hotel,10776,5260,110.82,48.81
+121-180,Resort Hotel,5229,1916,108.53,36.64
+181-250,City Hotel,6726,3452,105.97,51.32
+181-250,Resort Hotel,4384,1801,95.53,41.08
+251-365,City Hotel,7518,5482,87.76,72.92
+251-365,Resort Hotel,2915,1212,88.15,41.58
+365+,City Hotel,2704,1923,81.22,71.12
+365+,Resort Hotel,444,207,64.15,46.62

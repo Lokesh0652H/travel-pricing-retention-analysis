@@ -1,0 +1,15 @@
+arrival_dow,hotel,total_bookings,total_canceled,avg_adr,cancel_rate
+Friday,City Hotel,13954,6153,107.08,44.09
+Friday,Resort Hotel,5676,1824,100.76,32.14
+Monday,City Hotel,11823,4568,105.57,38.64
+Monday,Resort Hotel,6348,1627,97.49,25.63
+Saturday,City Hotel,10993,4798,105.82,43.65
+Saturday,Resort Hotel,7062,2331,96.4,33.01
+Sunday,City Hotel,9194,3158,106.54,34.35
+Sunday,Resort Hotel,4946,1406,100.23,28.43
+Thursday,City Hotel,13009,6310,103.18,48.5
+Thursday,Resort Hotel,6245,1617,89.31,25.89
+Tuesday,City Hotel,9127,3457,106.21,37.88
+Tuesday,Resort Hotel,4872,1143,90.19,23.46
+Wednesday,City Hotel,11229,4657,102.56,41.47
+Wednesday,Resort Hotel,4910,1174,89.49,23.91

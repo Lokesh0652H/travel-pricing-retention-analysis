@@ -1,0 +1,9 @@
+customer_type,hotel,total_bookings,total_canceled,avg_adr,avg_lead_time,cancel_rate
+Contract,City Hotel,2300,1105,94.05,126.48217391304348,48.04
+Contract,Resort Hotel,1776,157,79.12,164.32207207207207,8.84
+Group,City Hotel,293,29,91.95,57.14675767918089,9.9
+Group,Resort Hotel,284,30,74.76,52.901408450704224,10.56
+Transient,City Hotel,59403,27097,109.93,99.91958318603437,45.62
+Transient,Resort Hotel,30209,9416,101.11,80.27187262074216,31.17
+Transient-Party,City Hotel,17333,4870,90.87,142.04834708359778,28.1
+Transient-Party,Resort Hotel,7790,1519,75.44,125.8793324775353,19.5
